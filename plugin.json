@@ -1,0 +1,17 @@
+{
+  "name": "fin-unit-economics-cac-ltv",
+  "displayName": "Phân tích Unit Economics (CAC, LTV, Contribution Margin, Payback)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fin-unit-economics-cac-ltv",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Phân tích Unit Economics (CAC, LTV, Contribution Margin, Payback) - Đo lường và tối ưu hiệu quả kinh tế trên từng đơn vị khách hàng hoặc đơn hàng | AI Skill Tài chính DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fin-unit-economics-cac-ltv cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fin-unit-economics-cac-ltv"
+  ]
+}
